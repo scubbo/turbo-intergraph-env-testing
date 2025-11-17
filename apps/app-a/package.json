@@ -5,7 +5,7 @@
     "build": "mkdir -p dist && echo \"Your application output!\" > dist/app-output.txt && echo \"Application A is built!\"",
     "lint": "echo \"Linted!\"",
     "check-types": "echo \"Types checked!\"",
-    "doit": "echo \"Running Application A!\""
+    "doit": "echo \"Running Application A!\"; echo \"And I_HAVE_BEEN_RUN: $I_HAVE_BEEN_RUN\""
   },
   "dependencies": {
     "pkg-a": "workspace:*",
