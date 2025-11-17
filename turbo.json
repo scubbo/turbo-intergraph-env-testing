@@ -20,5 +20,8 @@
     "prebuild": {},
     "lint": {},
     "check-types": {}
-  }
+  },
+  "globalPassThroughEnv": [
+    "I_HAVE_BEEN_RUN"
+  ]
 }
