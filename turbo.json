@@ -1,6 +1,12 @@
 {
   "$schema": "https://turborepo.com/schema.json",
   "tasks": {
+    "doit": {
+      "dependsOn": [
+        "^doit"
+      ],
+      "cache": false
+    },
     "build": {
       "dependsOn": [
         "prebuild",

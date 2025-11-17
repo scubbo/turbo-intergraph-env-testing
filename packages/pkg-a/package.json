@@ -3,7 +3,8 @@
   "scripts": {
     "build": "echo \"Building at the speed of Turbo.\" > output-file.txt && cat output-file.txt",
     "lint": "echo \"Linted!\"",
-    "check-types": "echo \"Types checked!\""
+    "check-types": "echo \"Types checked!\"",
+    "doit": "echo \"Running Package A!\"; sleep 5; echo \"Setting I_HAVE_BEEN_RUN=true\"; export I_HAVE_BEEN_RUN=true; echo \"I_HAVE_BEEN_RUN: $I_HAVE_BEEN_RUN\""
   },
   "dependencies": {
     "tooling-config": "workspace:*"

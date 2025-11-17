@@ -4,7 +4,8 @@
   "scripts": {
     "build": "mkdir -p dist && echo \"Your application output!\" > dist/app-output.txt && echo \"Application A is built!\"",
     "lint": "echo \"Linted!\"",
-    "check-types": "echo \"Types checked!\""
+    "check-types": "echo \"Types checked!\"",
+    "doit": "echo \"Running Application A!\""
   },
   "dependencies": {
     "pkg-a": "workspace:*",
